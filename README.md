@@ -50,9 +50,12 @@
 </p>
 
 ### 🗄️ Database & Management
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="35" alt="MySQL" />
-<img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" height="35" alt="phpMyAdmin" />
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" height="45"/>
+
+<img src="https://www.vectorlogo.zone/logos/phpmyadmin/phpmyadmin-icon.svg" height="45"/>
+
 </p>
 
 ### 🛠️ Tools & DevOps
